@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Contact - Ice Cream</title>
+</head>
+
+<body style="
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url('https://cdn.leonardo.ai/users/b3ab831e-5c06-44fe-9003-ba35d6fe97c4/generations/1f1243da-634a-68f0-a97b-9af506a6448f/lucid-origin_a_vibrant_and_colorful_ice_cream_themed_background_image_for_a_contact_us_page_f-0.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+">
+
+<div class="container mt-5 text-light" 
+     style="background: rgba(0,0,0,0.6); border-radius: 20px; padding:30px; max-width:600px;">
+
+  <h2 class="text-center mb-4">Contact Form</h2>
+
+  <!-- ✅ FORM -->
+  <form action="/contact" method="POST">
+
+    <!-- Name -->
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+    </div>
+
+    <!-- Ice Cream -->
+    <div class="mb-3">
+      <label class="form-label">Which ice creams you want to order?</label>
+      <input type="text" name="icecream" class="form-control" placeholder="Enter your ice cream" required>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label class="form-label">Email address</label>
+      <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" name="password" class="form-control" placeholder="Enter password" required>
+    </div>
+
+    <!-- Address -->
+    <div class="mb-3">
+      <label class="form-label">Address</label>
+      <textarea name="address" class="form-control" rows="3" placeholder="Write something..." required></textarea>
+    </div>
+
+    <!-- Submit -->
+    <div class="text-center">
+      <button type="submit" class="btn btn-primary px-4">Submit</button>
+    </div>
+
+  </form>
+
+</div>
+
+</body>
+</html>

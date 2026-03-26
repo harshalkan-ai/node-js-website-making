@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="payment-container">
+
+    <h2 class="text-light">Payment Details</h2>
+
+    <form action="/place-order" method="POST">
+
+        <p class="title">Select Payment Method</p>
+
+        <label>
+            <input type="radio" name="payment" value="cod" required>
+            Cash on Delivery
+        </label>
+
+        <label>
+            <input type="radio" name="payment" value="online">
+            Online Payment
+        </label>
+
+        <input type="hidden" name="product" value="Chocolate Ice Cream">
+        <input type="hidden" name="price" value="150">
+
+        <button type="submit" class="btn btn-primary">Place Order</button>
+
+    </form>
+
+</div>
+</body>
+</html>

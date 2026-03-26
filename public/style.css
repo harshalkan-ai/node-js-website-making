@@ -1,0 +1,38 @@
+body{
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url('https://cdn.leonardo.ai/users/b3ab831e-5c06-44fe-9003-ba35d6fe97c4/generations/1f125c2a-608b-6e30-a2ca-b2be86f090e3/lucid-origin_a_colorful_digital_illustration_of_a_happy_young_girl_with_medium_brown_skin_and-0.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.payment-container{
+  background-color: blanchedalmond;
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+.text-light{
+  margin-bottom: 10px;
+}
+.title{
+  font-size: large;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+label{
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+button{
+  border-radius: 21px;
+  width:100%;
+  margin-top: 20px;
+  height:30px;
+}
